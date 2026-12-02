@@ -10,10 +10,17 @@ author_profile: true
 [My GitHub page](https://github.com/f18m?tab=repositories) is where all my recent activity is stored and indexed.
 In this page I keep track of my various projects involving computer science and computer programming. They are roughly ordered by year and by category.
 
+## Backup utilities (2026)
+
+* [rustic-scheduler](https://github.com/f18m/rustic-scheduler): a Docker-friendly service for scheduling Rustic backups, with monitoring, notifications and an optional web interface.
+* [prometheus-snapshot-manager](https://github.com/f18m/prometheus-snapshot-manager): a daemon that schedules, archives and uploads Prometheus snapshots, with retention and notifications.
+
 ## More HomeAssistant projects (2025-2026)
 
 * [ESPHome HA Interface Panel](https://github.com/f18m/esphome-ha-interface-panel): an ESPHome-based touch screen panel to install in your house to interface with HomeAssistant.
 * [Floor-heating controller](https://github.com/f18m/floor-heating-controller): an ESPHome package that allows me to control from Home Assistant all the hydraulic valves for floor heating.
+* [ESPHome fancoil controller](https://github.com/f18m/esphome-fancoil-controller): an ESPHome project to control multi-speed fancoil units from Home Assistant.
+* [ESPHome log collector](https://github.com/f18m/esphome-log-collector): a service that collects and retains logs from ESPHome devices, with an optional web interface.
 * [viessmann-optolink2mqtt](https://github.com/f18m/viessmann-optolink2mqtt): a bridge between my Viessmann heatpump device and MQTT to enable smart control of the house heating.
 * [HERAComm Invoice analyzer](https://github.com/f18m/heracomm-invoice-analyzer): an utility Python project to help me analyze invoices related to electric and gas utilities
 * [photo-metadata-sanitizer-tools](https://github.com/f18m/photo-metadata-sanitizer-tools): scripts and Docker containers to analyze and fix metadata in a semi-automated way across large photo collections.
