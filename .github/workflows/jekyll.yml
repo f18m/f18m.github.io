@@ -34,9 +34,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
       - name: Setup Ruby
-        uses: ruby/setup-ruby@v1.288.0
+        uses: ruby/setup-ruby@v1.346.0
         with:
-          ruby-version: '3.3' # Not needed with a .ruby-version file
+          ruby-version: '4.0.10' # Not needed with a .ruby-version file
           bundler-cache: true # runs 'bundle install' and caches installed gems automatically
           cache-version: 1 # Increment this number if you need to re-download cached gems
       - name: Setup Pages
