@@ -10,6 +10,10 @@ author_profile: true
 [My GitHub page](https://github.com/f18m?tab=repositories) is where all my recent activity is stored and indexed.
 In this page I keep track of my various projects involving computer science and computer programming. They are roughly ordered by year and by category.
 
+## More HomeAssistant projects (2027)
+
+* [ESPHome TAU K892M Smart Garage](https://github.com/f18m/esphome-k892m-smart-garage)
+
 ## Backup utilities (2026)
 
 * [rustic-scheduler](https://github.com/f18m/rustic-scheduler): a Docker-friendly service for scheduling Rustic backups, with monitoring, notifications and an optional web interface.
